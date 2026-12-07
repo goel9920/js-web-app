@@ -35,4 +35,20 @@ const myFunction = function(){
 console.log(typeof heros);
 console.log(typeof myObj);
 console.log(typeof myFunction);
-// https://262.ecma-international.org/5.1/#sec-11.4.3
+
+
+//stack(primitive), heap(non-primitive)
+let myYoutubeName="goel9920dotcom"
+let anotherName=myYoutubeName
+anotherName="manish goel"
+console.log(myYoutubeName)
+console.log(anotherName)
+
+let userOne={
+    email:"goel9920@gmail.com",
+    upi:"goel9920@hdfc"
+}
+let userTwo=userOne
+userTwo.email="goel9922@gmai.com"
+console.log(userOne.email)
+console.log(userTwo.email)
